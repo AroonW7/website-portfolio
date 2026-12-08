@@ -1,21 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Aroon Walia | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    
+    <title>Aroon Walia | Home</title>
 
     <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body class="bg-black text-white">
 
-    <h1 class="text-center mt-5">AROON WALIA</h1>
-    <p class="text-center">Digital Creator / Artist</p>
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">
+            AROON WALIA
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>         
+        </button>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex" id="mainNavbar">
+            <ul class="navbar-nav ms-auto gap-lg-4">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">HOME</a>
+                </li>
+
+                <li>
+                    <a class="nav-link" href="graphics.html">GRAPHIC COMPOSITIONS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="projects.html">MY PROJECTS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">CONTACT</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+
+</nav>
+
+   <!-- mobile nav menu -->
+<div class="offcanvas offcanvas-end bg-black text-white"
+     tabindex="-1"
+     id="mobileMenu"
+     aria-labelledby="mobileMenuTitle">
+    
+     <div class="offcanvas-header">
+        <h2 class="offcanvas-title fs-4" id="mobileMenuTitle">
+            MENU
+        </h2>
+
+        <button type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+            </button>
+     </div>
+
+     <div class="offcanvas-body d-flex flex-column">
+     <div class="d-flex flex-column justify-content-evenly text-center flex-grow-1">
+        <a href="index.html" class="text-white text-decoration-none fs-4">HOME</a>
+        <a href="graphics.html" class="text-white text-decoration-none fs-4">GRAPHIC COMPOSITIONS</a>
+        <a href="projects.html" class="text-white text-decoration-none fs-4">MY PROJECTS</a>
+        <a href="contact.html" class="text-white text-decoration-none fs-4">CONTACTS</a>
+      </div>
+     </div>
+    </div>
+
+<!-- HOME PAGE INTRODUCTION -->
+<main class="pt-5">
+    <section class="container-fluid text-center py-5">
+
+        <div class="row justify-content-center">
+            
+            <div class="col-12">
+
+                <h2 class="fs-4">
+                    DIGITAL CREATOR/ARTIST
+                </h2>
+
+                <h1 class="home-title text-center">
+                    <span>AROON</span> 
+                    <span class="d-block d-lg-inline">WALIA</span>
+                </h1>
+
+                <!-- main home page image -->
+            <div class="row justify-content-center">
+                <div class="col-12 text-center">
+                    <img src="asstes/mainimage-transparent.png" 
+                         alt="Aroon Walia"
+                         class="main-image">                   
+                </div>
+            </div>    
+
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid py-5 about-section d-none d-lg-block">
+
+        <div class="row justify-content-center">
+
+            <div class="col-12 text-center">
+
+                <h1 class="display-1 fw-bold position-relative"
+                    style="top: 100px;"> ABOUT ME</h1>
+
+                <div class="position-relative">
+                <img src="asstes/textboxes.png"
+                     alt="About Me decorative text boxes"
+                     class="img-fluid w-100">
+                     
+
+                     <!-- first about me text box text -->
+                     <div class="position-absolute text-white text-center"
+                          style="top: 14.2%; left: 20.5%; width: 55%;">
+
+                          <h3 class="fw-bold about-box-title">WHO AM I?</h3>
+                          <p class="about-box-text mt-3">
+                            My name is Aroon Walia. I'm a digital creator/artist studying Digital media at 
+                            Bristol UWE. My passion is for creativity, technology and storytelling.
+                            I mostly enjoy experimenting with different media to bring my ideas to life 
+                            through different forms of media. 
+                         </p>
+
+                    </div>
+
+                    <!-- second about me text box text ;) this shi looking toooo leng rn -->
+                    <div class="position-absolute text-white text-center"
+                         style="top: 42.5%; left: 20.5%; width: 55%">
+                        
+                        <h3 class="fw-bold about-box-title">MORE THAN JUST DESIGN</h3>
+
+                        <p class="about-box-text mt-3">
+                           Outside of Digital media. I'm passionate about Kickboxing, fitness and
+                           challenging myself both physically and mentally.
+                           I enjoy learning new skills, exploring new places and finding inspiration
+                           through different experiences. ONE LOVE.
+                        </p>
+
+                        
+                    </div>
+                    
+                    <!-- third about me text box text -->
+                    <div class="position-absolute text-white text-center"
+                         style="top: 66%; left: 21.5%; width: 55%">
+                        
+                         <h3 class="fw-bold about-box-title">SKILLS</h3>
+                            
+                         <span class="position-absolute about-box-title"
+                               style="top: 150%; left: 8%;">CODING</span>
+                         <span class="position-absolute about-box-title"
+                               style="top: 150%; left: 45%;">EDITING</span>
+                         <span class="position-absolute about-box-title"
+                               style="top: 150%; left: 78%;">HTML/CSS</span>
+                         <span class="position-absolute about-box-title"
+                               style="top: 300%; left: 25%;">FILMMAKING</span>
+                         <span class="position-absolute about-box-title"
+                               style="top: 300%; left: 60%;">MUAY THAI</span>   
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- mobile about me section-->
+    <section class="container-fluid py-5 d-block d-lg-none">
+
+        <h2 class="display-5 fw-bold text-center mb-4">
+            ABOUT ME
+        </h2>
+
+        <div class="row justify-content-center g-4">
+
+            <!-- who am i-->
+            <div class="col-12">
+                <img src="portfolio media/WHOAMI.png"
+                     alt="Who Am I"
+                     class="img-fluid w-100">
+            </div>
+
+            <!-- more than just design -->
+            <div class="col-12">
+                <img src="portfolio media/MORE.png"
+                     alt="More than just design"
+                     class="img-fluid w-100">
+            </div>
+
+            <!-- who am i-->
+            <div class="col-12">
+                <img src="portfolio media/SKILLS.png"
+                     alt="skills"
+                     class="img-fluid w-100">
+            </div>
+        </div>
+    </section>
+</main>
 
     <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script> 
+    <script src="js/bootstrap.min.js"></script>
+    
 </body>
 </html>

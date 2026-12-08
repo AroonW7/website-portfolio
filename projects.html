@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Aroon Walia | My Projects</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-black text-white">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">
+            AROON WALIA
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>         
+        </button>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex" id="mainNavbar">
+            <ul class="navbar-nav ms-auto gap-lg-4">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">HOME</a>
+                </li>
+
+                <li>
+                    <a class="nav-link" href="graphics.html">GRAPHIC COMPOSITIONS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="projects.html">MY PROJECTS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">CONTACT</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+
+</nav>
+
+   <!-- mobile nav menu -->
+<div class="offcanvas offcanvas-end bg-black text-white"
+     tabindex="-1"
+     id="mobileMenu"
+     aria-labelledby="mobileMenuTitle">
+    
+     <div class="offcanvas-header">
+        <h2 class="offcanvas-title fs-4" id="mobileMenuTitle">
+            MENU
+        </h2>
+
+        <button type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+            </button>
+     </div>
+
+     <div class="offcanvas-body d-flex flex-column">
+     <div class="d-flex flex-column justify-content-evenly text-center flex-grow-1">
+        <a href="index.html" class="text-white text-decoration-none fs-4">HOME</a>
+        <a href="graphics.html" class="text-white text-decoration-none fs-4">GRAPHIC COMPOSITIONS</a>
+        <a href="projects.html" class="text-white text-decoration-none fs-4">MY PROJECTS</a>
+        <a href="contact.html" class="text-white text-decoration-none fs-4">CONTACTS</a>
+      </div>
+     </div>
+    </div>
+
+<main class="pt-5">
+
+    <section class="container-fluid text-center py-5">
+
+        <div class="row justify-content-center">
+            <div class="col-12">
+
+                <h1 class="display-1 fw-bold">
+                    MY PROJECTS
+                </h1>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container py-5" style="max-width: 850px;">
+    <div class="row g-4">
+
+        <div class="col-12 col-lg-6 text-center">
+
+
+        <button
+            type="button"
+            class="btn p-0 border-0"
+            data-bs-toggle="modal"
+            data-bs-target="#robotModal">
+            <img
+                src="portfolio media/robot-final1 copy.png"
+                alt="Blender robot"
+                class="img-fluid rounded">
+        </button>
+
+            <h2 class="fw-bold mt-3">BLENDER ROBOT</h2>
+             <p class="text-white fs-6 mt-2">
+                    PRESS IMAGE
+             </p>
+        </div>
+
+        <!-- deep set thought vid-->
+        <div class="col-12 col-lg-6 text-center">
+
+            <button type="button"
+                    class="btn p-0 border-0 position-relative w-100"
+                    data-bs-toggle="modal"
+                    data-bs-target="#deepSetModal"
+                    aria-label="Play Deep Set Thought">
+            
+                <img src="portfolio media/DSTthumbnail.jpeg"    
+                     alt="Deep Set Thought thumbnail"
+                     class="img-fluid rounded w-100">
+
+                <!-- play icon over thumbnail-->
+                <span class="position-absolute top-50 start-50 translate-middle
+                             bg-dark bg-opacity-75 rounded-circle p-3 text-white">
+                             ▶
+                </span>
+
+            </button>
+
+            <h2 class="fw-bold mt-3">DEEP SET THOUGHT</h2>
+
+            <P class="text-white fs-6 mt-2">
+                PRESS VIDEO TO PLAY
+            </P>
+        </div>
+
+        <!-- standoff project -->
+        <div class="col-12 col-lg-6 text-center">
+
+            <button type="button"
+                    class="btn p-0 border-0 position-relative w-100"
+                    data-bs-toggle="modal"
+                    data-bs-target="#standoffModal"
+                    aria-label="Play Standoff">
+            
+                <img src="portfolio media/DUELthumbnail.jpeg"    
+                     alt="Standoff thumbnail"
+                     class="img-fluid rounded w-100">
+
+                <!-- play icon over thumbnail-->
+                <span class="position-absolute top-50 start-50 translate-middle
+                             bg-dark bg-opacity-75 rounded-circle p-3 text-white">
+                             ▶
+                </span>
+
+            </button>
+
+            <h2 class="fw-bold mt-3">DUEL AT HIGH NOON</h2>
+
+            <P class="text-white fs-6 mt-2">
+                PRESS VIDEO TO PLAY
+            </P>
+        </div> 
+
+<!-- graphic compositions project-->
+<div class="col-12 col-lg-6 text-center">
+
+    <button type="button"
+            class="btn p-0 border position-relative w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#compsModal"
+            aria-label="View Graphic Compositions">
+    
+       <img src="portfolio media/compthumbnail.png"
+            alt="Graphic Compositions thumbnail"
+            class="img-fluid rounded w-100 project-thumbnail comp-thumbnail">
+
+       <span class="position-absolute top-50 start-50 translate-middle
+                    bg-dark bg-opacity-75 rounded-cirlce p-3 text-white">
+             ▶
+        </span>
+    </button>
+
+    <h2 class="fw-bold mt-3"> PERSONAL COMPOSITION</h2>
+
+    <p class="text-white fs-6 mt-2">
+        PRESS VIDEO TO PLAY
+    </p>
+</div>
+
+    </div>
+
+
+</section>
+
+</main>
+
+<!-- Blender robot modal -->
+<div class="modal fade" id="robotModal" tabindex="-1" aria-labelledby="robotModalTitle" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-black text-white">
+
+            <div class="modal-header border-0">
+                <h2 class="modal-title fs-4" id="robotModalTitle">
+                    BLENDER ROBOT
+                </h2>
+        
+                <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div id="robotCarousel" class="carousel slide" data-bs-interval="false">
+
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="portfolio media/robot-final1 copy.png"
+                         class="d-block w-100" alt="Robot render 1">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="portfolio media/robot-final2.png"
+                         class="d-block w-100" alt="Robot render 2">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="portfolio media/robot-final3.png"
+                         class="d-block w-100" alt="Robot render 3">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="portfolio media/FINAL-ROBOT-no-lasers.png"
+                         class="d-block w-100" alt="Robot render 4">
+                </div>
+              </div>
+              
+              <!-- left arrow previous-->
+              <button class="carousel-control-prev" type="button"
+                      data-bs-target="#robotCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+             </button>
+
+             <!-- right arrow next -->
+             <button class="carousel-control-next" type="button"
+                     data-bs-target="#robotCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>    
+            </button>
+            
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- deep set thought modal -->
+<div class="modal fade" id="deepSetModal" tabindex="-1"
+     aria-labelledby="deepSetTitle" aria-hidden="true">
+    
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-black text-white">
+
+            <!-- modal header-->
+            <div class="modal-header border-0">
+                <h2 class="modal-title fs-4" id="deepSetTitle">
+                    DEEP SET THOUGHT
+                </h2>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="close">
+                </button>
+            </div>
+
+            <!-- vid player-->
+            <div class="modal-body">
+                <video id="deepSetVideo"
+                       class="w-100"
+                       controls playsinline>
+                    
+                    <source src="portfolio media/Deep Set Thought.mp4"
+                            type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- standoff modal -->
+<div class="modal fade" id="standoffModal" tabindex="-1"
+     aria-labelledby="standoffTitle" aria-hidden="true">
+    
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-black text-white">
+
+            <!-- modal header-->
+            <div class="modal-header border-0">
+                <h2 class="modal-title fs-4" id="standoffTitle">
+                    STANDOFF
+                </h2>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="close">
+                </button>
+            </div>
+
+            <!-- vid player-->
+            <div class="modal-body">
+                <video id="standoffVideo"
+                       class="w-100"
+                       controls playsinline>
+                    
+                    <source src="portfolio media/DUELvid.mp4"
+                            type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- graphic comps modal -->
+<div class="modal fade" id="compsModal" tabindex="-1"
+     aria-labelledby="compsModalTitle" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-black text-white">
+
+            <div class="modal-header border-0">
+                <h2 class="modal-title fs-4" id="compsModalTitle">
+                    GRAPHIC COMPOSITIONS
+                </h2>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <div id="compsCarousel" class="carousel slide" data-bs-interval="false">
+                <div class="carousel-inner">
+
+                  <!-- rep comp-->
+                  <div class="carousel-item active">
+                    <video class="d-block w-100" controls playsinline>
+                        <source src="portfolio media/repitition-comp.mp4"
+                                type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- contrast comp -->
+                 <div class="carousel-item">
+                    <video class="d-block w-100" controls playsinline>
+                        <source src="portfolio media/contrast-comp.mp4"
+                                type="video/mp4">
+                    </video>
+                 </div>
+
+                 <!-- randomise comp-->
+                 <div class="carousel-item">
+                    <video class="d-block w-100" controls playsinline>
+                        <source src="portfolio media/random-comp.mp4"
+                                type="video/mp4">
+                    </video>
+                 </div>
+            </div>
+         
+            <!-- left arrow previous-->
+              <button class="carousel-control-prev" type="button"
+                      data-bs-target="#compsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+             </button>
+
+             <!-- right arrow next -->
+             <button class="carousel-control-next" type="button"
+                     data-bs-target="#compsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>    
+            </button>
+
+        </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+    
+</body>
+</html>

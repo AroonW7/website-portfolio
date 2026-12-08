@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    
+    <title>Aroon Walia | Graphic Compositions</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-black text-white">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">
+            AROON WALIA
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>         
+        </button>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex" id="mainNavbar">
+            <ul class="navbar-nav ms-auto gap-lg-4">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">HOME</a>
+                </li>
+
+                <li>
+                    <a class="nav-link active" href="graphics.html">GRAPHIC COMPOSITIONS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="projects.html">MY PROJECTS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">CONTACT</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+
+</nav>
+
+   <!-- mobile nav menu -->
+<div class="offcanvas offcanvas-end bg-black text-white"
+     tabindex="-1"
+     id="mobileMenu"
+     aria-labelledby="mobileMenuTitle">
+    
+     <div class="offcanvas-header">
+        <h2 class="offcanvas-title fs-4" id="mobileMenuTitle">
+            MENU
+        </h2>
+
+        <button type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+            </button>
+     </div>
+
+     <div class="offcanvas-body d-flex flex-column">
+     <div class="d-flex flex-column justify-content-evenly text-center flex-grow-1">
+        <a href="index.html" class="text-white text-decoration-none fs-4">HOME</a>
+        <a href="graphics.html" class="text-white text-decoration-none fs-4">GRAPHIC COMPOSITIONS</a>
+        <a href="projects.html" class="text-white text-decoration-none fs-4">MY PROJECTS</a>
+        <a href="contact.html" class="text-white text-decoration-none fs-4">CONTACTS</a>
+      </div>
+     </div>
+    </div>
+
+<!-- Graphic Compositions Page -->
+<main class="pt-5">
+
+    <section class="container-fluid text-center py-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-12">
+
+                <h1 class="display-1 fw-bold">
+                    FIGMA 
+                    <span class="d-none d-lg-inline"></span>
+                    <span class="d-block d-lg-inline">COMPOSITIONS</span>
+                </h1>
+
+            </div>
+        </div>
+    </section>
+
+<!-- figma comps-->
+ <section class="container py-5">
+
+    <div class="row g-4 text-center">
+
+        <!-- repetitiion-->
+        <div class="col-12 col-lg-4">
+            <h2 class="fs-4 fw-bold mb-3">REPETITION</h2>
+            <img src="portfolio media/REPETIT.png"
+                 alt="Repetition composition"
+                 class="img-fluid rounded w-100">
+        </div>
+
+         <!-- contrast-->
+        <div class="col-12 col-lg-4">
+            <h2 class="fs-4 fw-bold mb-3">CONTRAST</h2>
+            <img src="portfolio media/YIN-YANG.png"
+                 alt="Contrast composition"
+                 class="img-fluid rounded w-100">
+        </div>
+
+         <!-- repetitiion-->
+        <div class="col-12 col-lg-4">
+            <h2 class="fs-4 fw-bold mb-3">RANDOMISATION</h2>
+            <img src="portfolio media/RANDOM.png"
+                 alt="Randomisation composition"
+                 class="img-fluid rounded w-100">
+        </div>
+    </div>
+ </section>
+
+</main>
+
+ <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+    
+</body>
+</html>
